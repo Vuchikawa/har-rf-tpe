@@ -2,6 +2,10 @@
 
 Trabalho final da disciplina de **Otimização de Processos** (UFSC): otimização de hiperparâmetros de um classificador *Random Forest* utilizando **TPE** (*Tree-structured Parzen Estimator*) com **Optuna** para o reconhecimento de atividades humanas (*Human Activity Recognition*).
 
+## Apresentação
+
+A apresentação do projeto está disponível no [YouTube](https://youtu.be/TD65f0HR0iE).
+
 ## Estrutura do Projeto
 
 - `src/har_rf_tpe/main.py`: executa a otimização com validação cruzada (3-fold, 200 *trials* em 10 sementes), avalia o modelo no conjunto de teste e salva figuras e tabelas em `report/`.
